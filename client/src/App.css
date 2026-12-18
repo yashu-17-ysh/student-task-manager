@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.app {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+h1 {
+  text-align: center;
+  color: #2563eb;
+}
+
+.app > p {
+  text-align: center;
+  color: #64748b;
+}
+
+.task-input {
+  display: flex;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.task span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.task .completed {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.task button:last-child {
+  background: #dc2626;
+}
+
+.task button:last-child:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 600px) {
+  .app {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .task {
+    flex-wrap: wrap;
+  }
+}
